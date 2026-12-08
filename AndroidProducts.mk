@@ -8,6 +8,5 @@ PRODUCT_MAKEFILES := \
     $(LOCAL_DIR)/twrp_spes.mk
 
 COMMON_LUNCH_CHOICES := \
-    twrp_spes-user \
-    twrp_spes-userdebug \
+    twrp_spes-bp2a-eng \
     twrp_spes-eng

@@ -40,6 +40,7 @@ if [ "$1" = "$FDEVICE" ] || [ "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
     export TARGET_DEVICE_ALT="spesn"
 
     # Feature flags
+    export FOX_AB_DEVICE=1
     export FOX_ENABLE_APP_MANAGER=1
     export FOX_DELETE_AROMAFM=1
     export FOX_USE_BASH_SHELL=1
@@ -55,13 +56,9 @@ if [ "$1" = "$FDEVICE" ] || [ "$FOX_BUILD_DEVICE" = "$FDEVICE" ]; then
     export OF_NO_MIUI_PATCH_WARNING=1
     export OF_DONT_PATCH_ENCRYPTED_DEVICE=1
     export OF_NO_TREBLE_COMPATIBILITY_CHECK=1
-    export FOX_BUILD_TYPE="Stable"
-    export OF_MAINTAINER="JashkiratV"
+    export FOX_BUILD_TYPE="Unofficial"
     export FOX_VIRTUAL_AB_DEVICE=1
     export OF_ADVANCED_SECURITY=1
-
-    # Use specific Magisk version
-    export FOX_USE_SPECIFIC_MAGISK_ZIP="$PWD/device/xiaomi/spes/addon/Magisk.v26.3.zip"
 
     # Screen configuration
     export OF_SCREEN_H=2400
