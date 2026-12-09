@@ -75,7 +75,6 @@ TARGET_KERNEL_SOURCE := kernel/xiaomi/spes
 BOARD_RAMDISK_USE_LZ4 := true
 
 # Metadata
-BOARD_BUILD_SYSTEM_ROOT_IMAGE := false
 BOARD_USES_METADATA_PARTITION := true
 
 # Partitions
