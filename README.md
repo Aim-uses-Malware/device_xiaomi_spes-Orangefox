@@ -14,6 +14,7 @@ repo sync -c -j$(nproc) --no-clone-bundle --no-tags
 
 git clone <this-device-tree> device/xiaomi/spes
 git clone -b main-a16-sm8250-base https://github.com/muralivijay/kernel_xiaomi_spes kernel/xiaomi/spes
+git clone -b lineage-23.2-caf https://github.com/LineageOS/android_hardware_qcom_bootctrl hardware/qcom-caf/bootctrl
 
 export ALLOW_MISSING_DEPENDENCIES=true
 export FOX_BUILD_DEVICE=spes

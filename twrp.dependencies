@@ -4,5 +4,11 @@
     "repository": "muralivijay/kernel_xiaomi_spes",
     "target_path": "kernel/xiaomi/spes",
     "revision": "main-a16-sm8250-base"
+  },
+  {
+    "remote": "github",
+    "repository": "LineageOS/android_hardware_qcom_bootctrl",
+    "target_path": "hardware/qcom-caf/bootctrl",
+    "revision": "lineage-23.2-caf"
   }
 ]
